@@ -1,9 +1,8 @@
 const NavLink = [
-    { label: "Features" },
-    { label: "Solutions" },
-    { label: "Vision" },
-    { label: "How it Works" },
-
+    { label: "Features", href: "#features" },
+    { label: "Technology", href: "#tech" },
+    { label: "Vision", href: "#vision" },
+    { label: "How it Works", href: "#how-it-works" },
 ];
 
 export { NavLink };

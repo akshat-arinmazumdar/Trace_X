@@ -4,11 +4,11 @@ const NavBar = () => {
   return (
     <header className="navbar">
       <nav className="navbar-nav">
-        <img src="/logo.svg" alt="Logo" className="navbar-logo" />
+        <div className="navbar-logo">TraceX</div>
 
         <ul className="navbar-links">
           {NavLink.map((link, index) => (
-            <li key={index} className="navbar-link">{link.label}</li>
+            <li key={index}><a href={link.href} className="navbar-link">{link.label}</a></li>
           ))}
         </ul>
 
